@@ -1,3 +1,4 @@
+import ProfileCard from "@/components/ProfileCard";
 import { ScrollView, StyleSheet } from "react-native";
 
 const USERS_DATA = [
@@ -12,10 +13,20 @@ const USERS_DATA = [
 export default function HomeScreen() {
   return (
       <ScrollView>
-        { /* Render the list of users using the UserItem component */ }
+      <ProfileCard
+  name="Margaux"
+  jobTitle="Business analyst"
+  imageUrl="https://images.unsplash.com/1/work-stations-plus-espresso.jpg?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+/>
+      <ProfileCard
+  name="Emile"
+  jobTitle="Best Product Owner Ever"
+  imageUrl="https://variety.com/wp-content/uploads/2024/01/Dwayne-Johnson_credHuyDoan-e1705977711715.jpg?w=1000&h=667&crop=1"
+/>
       </ScrollView>
   );
 }
+
 
 const styles = StyleSheet.create({
   container: {
